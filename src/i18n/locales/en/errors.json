@@ -1,0 +1,31 @@
+{
+  "http": {
+    "400": "Bad request",
+    "401": "Authentication required — please sign in",
+    "403": "You are not authorized for this action",
+    "404": "The requested resource was not found",
+    "409": "Conflicting resource exists",
+    "422": "Validation error",
+    "500": "Server error — please try again later"
+  },
+  "network": {
+    "offline": "No internet connection",
+    "timeout": "Request timed out",
+    "generic": "Connection error"
+  },
+  "auth": {
+    "sessionExpired": "Your session has expired",
+    "invalidCredentials": "Invalid credentials",
+    "forbidden": "You do not have access to this page"
+  },
+  "pages": {
+    "notFoundTitle": "Page Not Found",
+    "notFoundMessage": "The page you are looking for might have moved or been removed.",
+    "forbiddenTitle": "Access Denied",
+    "forbiddenMessage": "You do not have sufficient permissions to view this page.",
+    "backHome": "Back to home",
+    "errorBoundaryTitle": "An unexpected error occurred",
+    "errorBoundaryMessage": "You can refresh the page to try again."
+  },
+  "generic": "Something went wrong"
+}

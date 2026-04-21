@@ -1,0 +1,31 @@
+export const ENDPOINTS = {
+  AUTH: {
+    LOGIN: '/auth/login',
+    LOGOUT: '/auth/logout',
+    REFRESH: '/auth/refresh',
+    ME: '/auth/me',
+  },
+  LISTINGS: '/listings',
+  USERS: '/users',
+  CATEGORIES: '/categories',
+  LOCATIONS: '/locations',
+  ZONINGS: '/zonings',
+  REPORTS: '/reports',
+  MODERATION: '/moderation',
+  PACKAGES: '/packages',
+  TRANSACTIONS: '/transactions',
+  BANNERS: '/content/banners',
+  FAQS: '/content/faqs',
+  BLOG: '/content/blog',
+  SETTINGS: '/settings',
+  LOGS: {
+    AUDIT: '/logs/audit',
+    ACTIVITY: '/logs/activity',
+  },
+  DASHBOARD: {
+    STATS: '/dashboard/stats',
+    CHARTS: '/dashboard/charts',
+    ACTIVITY: '/dashboard/activity',
+  },
+  NOTIFICATIONS: '/notifications',
+} as const;

@@ -1,0 +1,82 @@
+{
+  "title": "Listings",
+  "subtitle": "Manage all land listings",
+  "new": "New Listing",
+  "columns": {
+    "thumbnail": "Image",
+    "title": "Title",
+    "category": "Category",
+    "location": "Location",
+    "price": "Price",
+    "areaM2": "Area",
+    "owner": "Owner",
+    "status": "Status",
+    "createdAt": "Created",
+    "actions": "Actions"
+  },
+  "status": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "expired": "Expired"
+  },
+  "zoning": {
+    "imarli": "Zoned",
+    "imarsiz": "Unzoned",
+    "koy_yerlesik": "Village Settlement",
+    "ihtilafli": "Disputed",
+    "tarim": "Agricultural"
+  },
+  "filters": {
+    "status": "Status",
+    "category": "Category",
+    "location": "Location",
+    "priceMin": "Min Price",
+    "priceMax": "Max Price",
+    "dateFrom": "From Date",
+    "dateTo": "To Date",
+    "search": "Search title or description"
+  },
+  "actions": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "feature": "Feature",
+    "delete": "Delete",
+    "edit": "Edit",
+    "viewOnSite": "View on site"
+  },
+  "dialogs": {
+    "approveTitle": "Approve Listing",
+    "approveMessage": "Are you sure you want to approve this listing?",
+    "rejectTitle": "Reject Listing",
+    "rejectMessage": "Please enter a rejection reason",
+    "rejectReasonLabel": "Rejection reason",
+    "featureTitle": "Feature Listing",
+    "featureMessage": "Select the featured duration",
+    "deleteTitle": "Delete Listing",
+    "deleteMessage": "This listing will be permanently deleted. Are you sure?"
+  },
+  "detail": {
+    "overview": "Overview",
+    "media": "Media",
+    "owner": "Owner",
+    "stats": "Statistics",
+    "viewCount": "Views",
+    "favoriteCount": "Favorites",
+    "featured": "Featured",
+    "rejectionReason": "Rejection Reason",
+    "noMedia": "No media"
+  },
+  "form": {
+    "newTitle": "Create New Listing",
+    "editTitle": "Edit Listing",
+    "success": "Listing saved successfully"
+  },
+  "toasts": {
+    "approved": "Listing approved",
+    "rejected": "Listing rejected",
+    "featured": "Listing featured",
+    "deleted": "Listing deleted"
+  },
+  "empty": "No listings yet"
+}

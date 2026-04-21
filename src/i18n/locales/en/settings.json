@@ -1,0 +1,23 @@
+{
+  "title": "System Settings",
+  "subtitle": "Manage platform configuration",
+  "categories": {
+    "general": "General",
+    "email": "Email",
+    "storage": "Storage",
+    "sms": "SMS",
+    "payment_gateway": "Payment Gateway"
+  },
+  "columns": {
+    "key": "Key",
+    "value": "Value",
+    "category": "Category",
+    "description": "Description",
+    "actions": "Actions"
+  },
+  "actions": {
+    "edit": "Edit",
+    "create": "New Setting"
+  },
+  "secret": "Secret"
+}

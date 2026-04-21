@@ -1,0 +1,23 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Overview of the Aperant platform",
+  "stats": {
+    "activeListings": "Active Listings",
+    "pendingApprovals": "Pending Approvals",
+    "registeredUsers": "Registered Users",
+    "monthlyRevenue": "Monthly Revenue",
+    "vsLastWeek": "vs last week",
+    "growth": "growth"
+  },
+  "charts": {
+    "listingsTrend": "Listings Trend (Last 30 Days)",
+    "usersPerDay": "New Users per Day (Last 30 Days)",
+    "categoryDistribution": "Category Distribution",
+    "revenueTrend": "Revenue Trend (Last 12 Months)"
+  },
+  "activity": {
+    "title": "Recent Activity",
+    "empty": "No activity yet",
+    "viewAll": "View all"
+  }
+}

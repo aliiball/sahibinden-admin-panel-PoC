@@ -1,0 +1,23 @@
+{
+  "title": "Sistem Ayarları",
+  "subtitle": "Platform yapılandırmasını yönetin",
+  "categories": {
+    "general": "Genel",
+    "email": "E-posta",
+    "storage": "Depolama",
+    "sms": "SMS",
+    "payment_gateway": "Ödeme Ağ Geçidi"
+  },
+  "columns": {
+    "key": "Anahtar",
+    "value": "Değer",
+    "category": "Kategori",
+    "description": "Açıklama",
+    "actions": "İşlemler"
+  },
+  "actions": {
+    "edit": "Düzenle",
+    "create": "Yeni Ayar"
+  },
+  "secret": "Gizli"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Users",
+  "subtitle": "Manage platform users",
+  "columns": {
+    "avatar": "Avatar",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone",
+    "role": "Role",
+    "status": "Status",
+    "createdAt": "Registered",
+    "listingCount": "Listings",
+    "actions": "Actions"
+  },
+  "status": {
+    "active": "Active",
+    "banned": "Banned",
+    "pending_verification": "Pending Verification"
+  },
+  "roles": {
+    "super_admin": "Super Admin",
+    "moderator": "Moderator",
+    "content_manager": "Content Manager",
+    "end_user": "End User"
+  },
+  "filters": {
+    "role": "Role",
+    "status": "Status",
+    "search": "Search name, email or phone"
+  },
+  "actions": {
+    "ban": "Ban",
+    "unban": "Unban",
+    "changeRole": "Change Role",
+    "verify": "Verify",
+    "delete": "Delete"
+  },
+  "dialogs": {
+    "banTitle": "Ban User",
+    "banReasonLabel": "Ban reason",
+    "banDurationLabel": "Duration",
+    "banPermanent": "Permanent",
+    "ban7": "7 days",
+    "ban30": "30 days",
+    "banCustom": "Custom",
+    "changeRoleTitle": "Change Role"
+  },
+  "detail": {
+    "profile": "Profile",
+    "listings": "Listings",
+    "activity": "Activity",
+    "messages": "Messages",
+    "joinedAt": "Joined",
+    "lastLogin": "Last login",
+    "bannedUntil": "Banned until",
+    "emailVerified": "Email verified",
+    "phoneVerified": "Phone verified"
+  },
+  "toasts": {
+    "banned": "User banned",
+    "unbanned": "Ban removed",
+    "roleChanged": "Role updated",
+    "verified": "User verified"
+  }
+}

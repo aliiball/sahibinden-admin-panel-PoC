@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "Aperant Admin",
+    "tagline": "Arsa Pazar Yeri Yönetim Paneli"
+  },
+  "actions": {
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "create": "Oluştur",
+    "view": "Görüntüle",
+    "confirm": "Onayla",
+    "close": "Kapat",
+    "submit": "Gönder",
+    "reset": "Sıfırla",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "clear": "Temizle",
+    "retry": "Yeniden Dene",
+    "back": "Geri",
+    "next": "İleri",
+    "previous": "Önceki",
+    "refresh": "Yenile",
+    "export": "Dışa Aktar",
+    "import": "İçe Aktar",
+    "more": "Daha Fazla"
+  },
+  "labels": {
+    "yes": "Evet",
+    "no": "Hayır",
+    "all": "Tümü",
+    "none": "Yok",
+    "active": "Aktif",
+    "inactive": "Pasif",
+    "loading": "Yükleniyor...",
+    "empty": "Kayıt bulunamadı",
+    "total": "Toplam",
+    "of": "/",
+    "status": "Durum",
+    "created": "Oluşturulma",
+    "updated": "Güncellenme",
+    "actions": "İşlemler",
+    "name": "Ad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "role": "Rol",
+    "language": "Dil",
+    "theme": "Tema",
+    "profile": "Profil",
+    "logout": "Çıkış Yap",
+    "login": "Giriş Yap",
+    "settings": "Ayarlar",
+    "description": "Açıklama",
+    "price": "Fiyat",
+    "currency": "Para Birimi",
+    "date": "Tarih",
+    "dateRange": "Tarih Aralığı",
+    "from": "Başlangıç",
+    "to": "Bitiş"
+  },
+  "theme": {
+    "light": "Açık",
+    "dark": "Koyu",
+    "system": "Sistem"
+  },
+  "confirmations": {
+    "areYouSure": "Emin misiniz?",
+    "thisCannotBeUndone": "Bu işlem geri alınamaz."
+  },
+  "messages": {
+    "saved": "Kaydedildi",
+    "deleted": "Silindi",
+    "created": "Oluşturuldu",
+    "updated": "Güncellendi",
+    "success": "İşlem başarılı",
+    "error": "Bir hata oluştu"
+  },
+  "pagination": {
+    "rowsPerPage": "Sayfa başına",
+    "page": "Sayfa"
+  }
+}

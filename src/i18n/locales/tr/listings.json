@@ -1,0 +1,82 @@
+{
+  "title": "İlanlar",
+  "subtitle": "Tüm arsa ilanlarını yönetin",
+  "new": "Yeni İlan",
+  "columns": {
+    "thumbnail": "Görsel",
+    "title": "Başlık",
+    "category": "Kategori",
+    "location": "Lokasyon",
+    "price": "Fiyat",
+    "areaM2": "Alan",
+    "owner": "İlan Sahibi",
+    "status": "Durum",
+    "createdAt": "Oluşturulma",
+    "actions": "İşlemler"
+  },
+  "status": {
+    "pending": "Onay Bekliyor",
+    "approved": "Onaylandı",
+    "rejected": "Reddedildi",
+    "expired": "Süresi Doldu"
+  },
+  "zoning": {
+    "imarli": "İmarlı",
+    "imarsiz": "İmarsız",
+    "koy_yerlesik": "Köy Yerleşik Alanı",
+    "ihtilafli": "İhtilaflı",
+    "tarim": "Tarım"
+  },
+  "filters": {
+    "status": "Durum",
+    "category": "Kategori",
+    "location": "Lokasyon",
+    "priceMin": "Min Fiyat",
+    "priceMax": "Maks Fiyat",
+    "dateFrom": "Başlangıç Tarihi",
+    "dateTo": "Bitiş Tarihi",
+    "search": "Başlık veya açıklama ara"
+  },
+  "actions": {
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "feature": "Öne Çıkar",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "viewOnSite": "Sitede Görüntüle"
+  },
+  "dialogs": {
+    "approveTitle": "İlanı Onayla",
+    "approveMessage": "Bu ilanı onaylamak istediğinize emin misiniz?",
+    "rejectTitle": "İlanı Reddet",
+    "rejectMessage": "Lütfen red sebebini yazınız",
+    "rejectReasonLabel": "Red Sebebi",
+    "featureTitle": "İlanı Öne Çıkar",
+    "featureMessage": "Öne çıkarma süresini seçiniz",
+    "deleteTitle": "İlanı Sil",
+    "deleteMessage": "Bu ilan kalıcı olarak silinecek. Emin misiniz?"
+  },
+  "detail": {
+    "overview": "Genel Bilgiler",
+    "media": "Görseller",
+    "owner": "İlan Sahibi",
+    "stats": "İstatistikler",
+    "viewCount": "Görüntüleme",
+    "favoriteCount": "Favori",
+    "featured": "Öne Çıkarılmış",
+    "rejectionReason": "Red Sebebi",
+    "noMedia": "Görsel yok"
+  },
+  "form": {
+    "newTitle": "Yeni İlan Oluştur",
+    "editTitle": "İlanı Düzenle",
+    "success": "İlan başarıyla kaydedildi"
+  },
+  "toasts": {
+    "approved": "İlan onaylandı",
+    "rejected": "İlan reddedildi",
+    "featured": "İlan öne çıkarıldı",
+    "deleted": "İlan silindi"
+  },
+  "empty": "Henüz ilan bulunmuyor"
+}

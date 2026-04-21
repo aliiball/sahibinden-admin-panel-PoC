@@ -1,0 +1,23 @@
+{
+  "title": "Gösterge Paneli",
+  "subtitle": "Aperant platformunun genel görünümü",
+  "stats": {
+    "activeListings": "Aktif İlanlar",
+    "pendingApprovals": "Onay Bekleyen",
+    "registeredUsers": "Kayıtlı Kullanıcılar",
+    "monthlyRevenue": "Aylık Gelir",
+    "vsLastWeek": "Geçen haftaya göre",
+    "growth": "büyüme"
+  },
+  "charts": {
+    "listingsTrend": "İlan Trendi (Son 30 Gün)",
+    "usersPerDay": "Günlük Yeni Kullanıcı (Son 30 Gün)",
+    "categoryDistribution": "Kategori Dağılımı",
+    "revenueTrend": "Gelir Trendi (Son 12 Ay)"
+  },
+  "activity": {
+    "title": "Son Aktiviteler",
+    "empty": "Henüz aktivite bulunmuyor",
+    "viewAll": "Tümünü Gör"
+  }
+}

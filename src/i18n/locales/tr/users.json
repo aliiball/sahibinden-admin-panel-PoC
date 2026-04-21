@@ -1,0 +1,65 @@
+{
+  "title": "Kullanıcılar",
+  "subtitle": "Platform kullanıcılarını yönetin",
+  "columns": {
+    "avatar": "Avatar",
+    "fullName": "Ad Soyad",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "role": "Rol",
+    "status": "Durum",
+    "createdAt": "Kayıt Tarihi",
+    "listingCount": "İlan Sayısı",
+    "actions": "İşlemler"
+  },
+  "status": {
+    "active": "Aktif",
+    "banned": "Yasaklı",
+    "pending_verification": "Doğrulama Bekliyor"
+  },
+  "roles": {
+    "super_admin": "Süper Admin",
+    "moderator": "Moderatör",
+    "content_manager": "İçerik Yöneticisi",
+    "end_user": "Son Kullanıcı"
+  },
+  "filters": {
+    "role": "Rol",
+    "status": "Durum",
+    "search": "Ad, e-posta veya telefon ara"
+  },
+  "actions": {
+    "ban": "Yasakla",
+    "unban": "Yasağı Kaldır",
+    "changeRole": "Rolü Değiştir",
+    "verify": "Doğrula",
+    "delete": "Sil"
+  },
+  "dialogs": {
+    "banTitle": "Kullanıcıyı Yasakla",
+    "banReasonLabel": "Yasaklama sebebi",
+    "banDurationLabel": "Süre",
+    "banPermanent": "Kalıcı",
+    "ban7": "7 gün",
+    "ban30": "30 gün",
+    "banCustom": "Özel",
+    "changeRoleTitle": "Rol Değiştir"
+  },
+  "detail": {
+    "profile": "Profil",
+    "listings": "İlanlar",
+    "activity": "Aktivite",
+    "messages": "Mesajlar",
+    "joinedAt": "Kayıt tarihi",
+    "lastLogin": "Son giriş",
+    "bannedUntil": "Yasak bitiş",
+    "emailVerified": "E-posta doğrulanmış",
+    "phoneVerified": "Telefon doğrulanmış"
+  },
+  "toasts": {
+    "banned": "Kullanıcı yasaklandı",
+    "unbanned": "Yasak kaldırıldı",
+    "roleChanged": "Rol güncellendi",
+    "verified": "Kullanıcı doğrulandı"
+  }
+}

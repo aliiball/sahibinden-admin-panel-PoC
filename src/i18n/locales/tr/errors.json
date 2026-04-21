@@ -1,0 +1,31 @@
+{
+  "http": {
+    "400": "Geçersiz istek",
+    "401": "Yetkilendirme gerekli — lütfen giriş yapınız",
+    "403": "Bu işleme yetkiniz yok",
+    "404": "Aradığınız kayıt bulunamadı",
+    "409": "Çakışan bir kayıt mevcut",
+    "422": "Doğrulama hatası",
+    "500": "Sunucu hatası — lütfen daha sonra tekrar deneyin"
+  },
+  "network": {
+    "offline": "İnternet bağlantısı yok",
+    "timeout": "İstek zaman aşımına uğradı",
+    "generic": "Bağlantı hatası"
+  },
+  "auth": {
+    "sessionExpired": "Oturum süreniz doldu",
+    "invalidCredentials": "Geçersiz kullanıcı bilgileri",
+    "forbidden": "Bu sayfaya erişim yetkiniz yok"
+  },
+  "pages": {
+    "notFoundTitle": "Sayfa Bulunamadı",
+    "notFoundMessage": "Aradığınız sayfa taşınmış veya silinmiş olabilir.",
+    "forbiddenTitle": "Erişim Engellendi",
+    "forbiddenMessage": "Bu sayfayı görüntülemek için yeterli yetkiniz yok.",
+    "backHome": "Ana sayfaya dön",
+    "errorBoundaryTitle": "Beklenmeyen bir hata oluştu",
+    "errorBoundaryMessage": "Sayfayı yenileyerek tekrar deneyebilirsiniz."
+  },
+  "generic": "Bir şeyler ters gitti"
+}

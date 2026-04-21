@@ -1,0 +1,210 @@
+{
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Manage land categories",
+    "columns": {
+      "name": "Name",
+      "slug": "Slug",
+      "icon": "Icon",
+      "listingCount": "Listings",
+      "sortOrder": "Order",
+      "isActive": "Active",
+      "actions": "Actions"
+    },
+    "form": {
+      "newTitle": "New Category",
+      "editTitle": "Edit Category"
+    }
+  },
+  "locations": {
+    "title": "Locations",
+    "subtitle": "Province / District / Neighborhood hierarchy",
+    "levels": {
+      "province": "Province",
+      "district": "District",
+      "neighborhood": "Neighborhood"
+    },
+    "form": {
+      "newTitle": "New Location",
+      "editTitle": "Edit Location"
+    }
+  },
+  "zonings": {
+    "title": "Zoning Statuses",
+    "subtitle": "Manage available zoning statuses",
+    "form": {
+      "newTitle": "New Zoning Status",
+      "editTitle": "Edit Zoning Status"
+    }
+  },
+  "moderation": {
+    "title": "Moderation Queue",
+    "subtitle": "Review user reports",
+    "columns": {
+      "reporter": "Reporter",
+      "target": "Target",
+      "targetType": "Target Type",
+      "reason": "Reason",
+      "status": "Status",
+      "createdAt": "Date"
+    },
+    "targets": {
+      "listing": "Listing",
+      "user": "User",
+      "message": "Message"
+    },
+    "status": {
+      "open": "Open",
+      "in_review": "In Review",
+      "resolved": "Resolved",
+      "dismissed": "Dismissed"
+    },
+    "actions": {
+      "dismiss": "Dismiss",
+      "warn": "Warn",
+      "removeContent": "Remove Content",
+      "banUser": "Ban User"
+    },
+    "toasts": {
+      "dismissed": "Report dismissed",
+      "resolved": "Report resolved"
+    }
+  },
+  "packages": {
+    "title": "Packages",
+    "subtitle": "Featured and boost packages",
+    "columns": {
+      "name": "Name",
+      "type": "Type",
+      "price": "Price",
+      "duration": "Duration (days)",
+      "isActive": "Active",
+      "sortOrder": "Order",
+      "purchaseCount": "Purchases"
+    },
+    "types": {
+      "featured": "Featured",
+      "boost": "Boost",
+      "premium": "Premium"
+    },
+    "form": {
+      "newTitle": "New Package",
+      "editTitle": "Edit Package"
+    }
+  },
+  "transactions": {
+    "title": "Transactions",
+    "subtitle": "Payment transactions",
+    "columns": {
+      "reference": "Reference",
+      "user": "User",
+      "package": "Package",
+      "amount": "Amount",
+      "method": "Payment Method",
+      "status": "Status",
+      "createdAt": "Date"
+    },
+    "status": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "refunded": "Refunded",
+      "failed": "Failed"
+    },
+    "methods": {
+      "credit_card": "Credit Card",
+      "bank_transfer": "Bank Transfer",
+      "wallet": "Wallet"
+    },
+    "actions": {
+      "refund": "Refund"
+    }
+  },
+  "content": {
+    "banners": {
+      "title": "Banners",
+      "subtitle": "Homepage banner management",
+      "columns": {
+        "title": "Title",
+        "image": "Image",
+        "period": "Period",
+        "isActive": "Active",
+        "sortOrder": "Order"
+      },
+      "form": {
+        "newTitle": "New Banner",
+        "editTitle": "Edit Banner"
+      }
+    },
+    "faqs": {
+      "title": "FAQs",
+      "subtitle": "Manage FAQ entries",
+      "columns": {
+        "question": "Question",
+        "category": "Category",
+        "isActive": "Active",
+        "sortOrder": "Order"
+      },
+      "form": {
+        "newTitle": "New FAQ",
+        "editTitle": "Edit FAQ"
+      }
+    },
+    "blog": {
+      "title": "Blog",
+      "subtitle": "Manage blog posts",
+      "columns": {
+        "title": "Title",
+        "slug": "Slug",
+        "author": "Author",
+        "status": "Status",
+        "publishedAt": "Published"
+      },
+      "status": {
+        "draft": "Draft",
+        "published": "Published",
+        "archived": "Archived"
+      },
+      "form": {
+        "newTitle": "New Post",
+        "editTitle": "Edit Post"
+      }
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Platform analytics and report builder",
+    "types": {
+      "listings": "Listings Report",
+      "users": "Users Report",
+      "revenue": "Revenue Report",
+      "activity": "Activity Report"
+    },
+    "exportCsv": "Export as CSV",
+    "selectType": "Select report type",
+    "generate": "Generate Report",
+    "empty": "No report generated yet"
+  },
+  "logs": {
+    "audit": {
+      "title": "Audit Log",
+      "subtitle": "Admin actions",
+      "columns": {
+        "admin": "Admin",
+        "action": "Action",
+        "target": "Target",
+        "ip": "IP",
+        "createdAt": "Date"
+      }
+    },
+    "activity": {
+      "title": "Activity Log",
+      "subtitle": "User activities",
+      "columns": {
+        "user": "User",
+        "action": "Action",
+        "ip": "IP",
+        "createdAt": "Date"
+      }
+    }
+  }
+}

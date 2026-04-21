@@ -1,0 +1,44 @@
+{
+  "modules": {
+    "dashboard": "Dashboard",
+    "listings": "Listings",
+    "users": "Users",
+    "categories": "Categories",
+    "locations": "Locations",
+    "zonings": "Zoning Statuses",
+    "reports": "Reports",
+    "moderation": "Moderation",
+    "packages": "Packages",
+    "transactions": "Transactions",
+    "content": "Content",
+    "banners": "Banners",
+    "faqs": "FAQs",
+    "blog": "Blog",
+    "settings": "Settings",
+    "logs": "Logs",
+    "auditLog": "Audit Log",
+    "activityLog": "Activity Log",
+    "profile": "Profile"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "list": "List",
+    "detail": "Detail",
+    "new": "New",
+    "edit": "Edit"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "listings": "Listings",
+    "newListing": "New Listing",
+    "notifications": "Notifications",
+    "profile": "Profile"
+  },
+  "header": {
+    "search": "Search",
+    "notifications": "Notifications",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleSidebar": "Toggle sidebar"
+  }
+}

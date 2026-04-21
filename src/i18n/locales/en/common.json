@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "Aperant Admin",
+    "tagline": "Land Marketplace Management Panel"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "view": "View",
+    "confirm": "Confirm",
+    "close": "Close",
+    "submit": "Submit",
+    "reset": "Reset",
+    "search": "Search",
+    "filter": "Filter",
+    "clear": "Clear",
+    "retry": "Retry",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "refresh": "Refresh",
+    "export": "Export",
+    "import": "Import",
+    "more": "More"
+  },
+  "labels": {
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "none": "None",
+    "active": "Active",
+    "inactive": "Inactive",
+    "loading": "Loading...",
+    "empty": "No records found",
+    "total": "Total",
+    "of": "of",
+    "status": "Status",
+    "created": "Created",
+    "updated": "Updated",
+    "actions": "Actions",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "role": "Role",
+    "language": "Language",
+    "theme": "Theme",
+    "profile": "Profile",
+    "logout": "Logout",
+    "login": "Login",
+    "settings": "Settings",
+    "description": "Description",
+    "price": "Price",
+    "currency": "Currency",
+    "date": "Date",
+    "dateRange": "Date Range",
+    "from": "From",
+    "to": "To"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "confirmations": {
+    "areYouSure": "Are you sure?",
+    "thisCannotBeUndone": "This action cannot be undone."
+  },
+  "messages": {
+    "saved": "Saved",
+    "deleted": "Deleted",
+    "created": "Created",
+    "updated": "Updated",
+    "success": "Operation successful",
+    "error": "An error occurred"
+  },
+  "pagination": {
+    "rowsPerPage": "Rows per page",
+    "page": "Page"
+  }
+}

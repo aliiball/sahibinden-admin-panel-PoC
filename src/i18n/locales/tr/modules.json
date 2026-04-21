@@ -1,0 +1,210 @@
+{
+  "categories": {
+    "title": "Kategoriler",
+    "subtitle": "Arsa kategorilerini yönetin",
+    "columns": {
+      "name": "Ad",
+      "slug": "Slug",
+      "icon": "İkon",
+      "listingCount": "İlan Sayısı",
+      "sortOrder": "Sıralama",
+      "isActive": "Aktif",
+      "actions": "İşlemler"
+    },
+    "form": {
+      "newTitle": "Yeni Kategori",
+      "editTitle": "Kategoriyi Düzenle"
+    }
+  },
+  "locations": {
+    "title": "Lokasyonlar",
+    "subtitle": "İl / İlçe / Mahalle hiyerarşisi",
+    "levels": {
+      "province": "İl",
+      "district": "İlçe",
+      "neighborhood": "Mahalle"
+    },
+    "form": {
+      "newTitle": "Yeni Lokasyon",
+      "editTitle": "Lokasyonu Düzenle"
+    }
+  },
+  "zonings": {
+    "title": "İmar Durumları",
+    "subtitle": "Geçerli imar durumlarını yönetin",
+    "form": {
+      "newTitle": "Yeni İmar Durumu",
+      "editTitle": "İmar Durumunu Düzenle"
+    }
+  },
+  "moderation": {
+    "title": "Moderasyon Kuyruğu",
+    "subtitle": "Kullanıcı şikayetlerini değerlendirin",
+    "columns": {
+      "reporter": "Şikayetçi",
+      "target": "Hedef",
+      "targetType": "Hedef Tipi",
+      "reason": "Sebep",
+      "status": "Durum",
+      "createdAt": "Tarih"
+    },
+    "targets": {
+      "listing": "İlan",
+      "user": "Kullanıcı",
+      "message": "Mesaj"
+    },
+    "status": {
+      "open": "Açık",
+      "in_review": "İncelemede",
+      "resolved": "Çözüldü",
+      "dismissed": "Reddedildi"
+    },
+    "actions": {
+      "dismiss": "Reddet",
+      "warn": "Uyar",
+      "removeContent": "İçeriği Kaldır",
+      "banUser": "Kullanıcıyı Yasakla"
+    },
+    "toasts": {
+      "dismissed": "Şikayet reddedildi",
+      "resolved": "Şikayet çözüldü"
+    }
+  },
+  "packages": {
+    "title": "Paketler",
+    "subtitle": "Öne çıkarma ve doping paketleri",
+    "columns": {
+      "name": "Ad",
+      "type": "Tip",
+      "price": "Fiyat",
+      "duration": "Süre (gün)",
+      "isActive": "Aktif",
+      "sortOrder": "Sıralama",
+      "purchaseCount": "Satın Alım"
+    },
+    "types": {
+      "featured": "Vitrin",
+      "boost": "Doping",
+      "premium": "Premium"
+    },
+    "form": {
+      "newTitle": "Yeni Paket",
+      "editTitle": "Paketi Düzenle"
+    }
+  },
+  "transactions": {
+    "title": "İşlemler",
+    "subtitle": "Ödeme işlemleri",
+    "columns": {
+      "reference": "Referans",
+      "user": "Kullanıcı",
+      "package": "Paket",
+      "amount": "Tutar",
+      "method": "Ödeme Yöntemi",
+      "status": "Durum",
+      "createdAt": "Tarih"
+    },
+    "status": {
+      "pending": "Beklemede",
+      "completed": "Tamamlandı",
+      "refunded": "İade Edildi",
+      "failed": "Başarısız"
+    },
+    "methods": {
+      "credit_card": "Kredi Kartı",
+      "bank_transfer": "Havale/EFT",
+      "wallet": "Cüzdan"
+    },
+    "actions": {
+      "refund": "İade Et"
+    }
+  },
+  "content": {
+    "banners": {
+      "title": "Banner'lar",
+      "subtitle": "Anasayfa banner yönetimi",
+      "columns": {
+        "title": "Başlık",
+        "image": "Görsel",
+        "period": "Dönem",
+        "isActive": "Aktif",
+        "sortOrder": "Sıra"
+      },
+      "form": {
+        "newTitle": "Yeni Banner",
+        "editTitle": "Banner'ı Düzenle"
+      }
+    },
+    "faqs": {
+      "title": "Sıkça Sorulan Sorular",
+      "subtitle": "SSS girişlerini yönetin",
+      "columns": {
+        "question": "Soru",
+        "category": "Kategori",
+        "isActive": "Aktif",
+        "sortOrder": "Sıra"
+      },
+      "form": {
+        "newTitle": "Yeni SSS",
+        "editTitle": "SSS'yi Düzenle"
+      }
+    },
+    "blog": {
+      "title": "Blog",
+      "subtitle": "Blog yazılarını yönetin",
+      "columns": {
+        "title": "Başlık",
+        "slug": "Slug",
+        "author": "Yazar",
+        "status": "Durum",
+        "publishedAt": "Yayın Tarihi"
+      },
+      "status": {
+        "draft": "Taslak",
+        "published": "Yayında",
+        "archived": "Arşivlendi"
+      },
+      "form": {
+        "newTitle": "Yeni Yazı",
+        "editTitle": "Yazıyı Düzenle"
+      }
+    }
+  },
+  "reports": {
+    "title": "Raporlar",
+    "subtitle": "Platform analitiği ve rapor üreticisi",
+    "types": {
+      "listings": "İlan Raporu",
+      "users": "Kullanıcı Raporu",
+      "revenue": "Gelir Raporu",
+      "activity": "Aktivite Raporu"
+    },
+    "exportCsv": "CSV Olarak Dışa Aktar",
+    "selectType": "Rapor türünü seçin",
+    "generate": "Rapor Üret",
+    "empty": "Henüz rapor üretilmedi"
+  },
+  "logs": {
+    "audit": {
+      "title": "Denetim Kaydı",
+      "subtitle": "Admin aksiyonları",
+      "columns": {
+        "admin": "Yönetici",
+        "action": "Aksiyon",
+        "target": "Hedef",
+        "ip": "IP",
+        "createdAt": "Tarih"
+      }
+    },
+    "activity": {
+      "title": "Aktivite Kaydı",
+      "subtitle": "Kullanıcı aktiviteleri",
+      "columns": {
+        "user": "Kullanıcı",
+        "action": "Aksiyon",
+        "ip": "IP",
+        "createdAt": "Tarih"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "modules": {
+    "dashboard": "Gösterge Paneli",
+    "listings": "İlanlar",
+    "users": "Kullanıcılar",
+    "categories": "Kategoriler",
+    "locations": "Lokasyonlar",
+    "zonings": "İmar Durumları",
+    "reports": "Raporlar",
+    "moderation": "Moderasyon",
+    "packages": "Paketler",
+    "transactions": "İşlemler",
+    "content": "İçerik",
+    "banners": "Banner'lar",
+    "faqs": "SSS",
+    "blog": "Blog",
+    "settings": "Ayarlar",
+    "logs": "Loglar",
+    "auditLog": "Denetim Kaydı",
+    "activityLog": "Aktivite Kaydı",
+    "profile": "Profil"
+  },
+  "breadcrumbs": {
+    "home": "Ana Sayfa",
+    "list": "Liste",
+    "detail": "Detay",
+    "new": "Yeni",
+    "edit": "Düzenle"
+  },
+  "tabs": {
+    "dashboard": "Panel",
+    "listings": "İlanlar",
+    "newListing": "Yeni İlan",
+    "notifications": "Bildirimler",
+    "profile": "Profil"
+  },
+  "header": {
+    "search": "Ara",
+    "notifications": "Bildirimler",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "toggleSidebar": "Kenar çubuğunu aç/kapat"
+  }
+}
